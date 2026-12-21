@@ -21,7 +21,7 @@
 
 <section id="ja">
 <h1>プライバシーポリシー</h1>
-<p class="meta">アプリ: ゲームより笑顔 (AFK for Smiles)<br>提供者: Psychic Beaver (さいきっくびーばー)<br>制定日: 2026年12月16日</p>
+<p class="meta">アプリ: ゲームより笑顔 (AFK for Smiles)<br>提供者: Psychic Beaver (さいきっくびーばー)<br>制定日: 2026年12月16日<br>改定日: 2026年12月21日</p>
 
 <p>このポリシーは、Android アプリ「ゲームより笑顔」(以下「本アプリ」) が扱う情報について説明するものです。</p>
 
@@ -32,7 +32,7 @@
 <ul>
   <li><strong>写真</strong> (カメラで撮った写真、利用者が選んだスクリーンショット): 端末内に保存します。利用者が共有やギャラリーへの保存を選んだときだけ、選んだ先に渡します。</li>
   <li><strong>記録の内容</strong> (日時、時間、手応え、ゲーム名、呼び方、設定): 端末内に保存します。</li>
-  <li><strong>顔の検出</strong>: 共有カードの顔スタンプのため、Google の ML Kit を使って端末の中で顔の位置を調べます。画像も結果も外部に送りません。</li>
+  <li><strong>顔の検出</strong>: 共有カードの顔スタンプのため、Google の ML Kit を使って端末の中で顔の位置を調べます。画像も結果も外部に送りません (動作の診断情報だけは Google に送られます。「3. 外部に送られる情報」をご覧ください)。</li>
   <li><strong>使用状況へのアクセス</strong> (任意): 許可した場合だけ、直前に使っていたゲームを自動で選ぶために端末内で調べます。外部には送りません。</li>
 </ul>
 
@@ -41,6 +41,7 @@
   <tr><th>送り先</th><th>内容</th><th>目的・タイミング</th></tr>
   <tr><td>Google Firebase Analytics</td><td>アプリの操作の種類と回数 (例: 記録の開始・完了、共有、まとめの表示)、アプリのインスタンス ID、端末の機種・OS、言語、おおまかな地域、アプリのバージョン</td><td>アプリの改善のための利用状況の把握。設定の「利用状況の送信」がオンのときだけ。広告 ID は集めない設定です</td></tr>
   <tr><td>Google AdMob</td><td>広告 ID、IP アドレス (おおまかな位置の推定)、広告の表示・視聴の情報、端末とアプリの情報、不正防止・診断の情報</td><td>リワード広告の配信と効果測定。利用者が「広告を見る」を選んだときだけ</td></tr>
+  <tr><td>Google ML Kit (顔の検出)</td><td>端末の機種・OS、アプリの名前 (パッケージ名) とバージョン、インストールごとの ID (個人や端末を特定するためのものではありません)、処理時間・画像の形式と大きさ・エラーなどの診断情報。<strong>写真そのものと、顔の検出結果は含みません</strong></td><td>Google による ML Kit の診断と利用状況の分析。共有カードを作るために顔の検出を使ったとき</td></tr>
   <tr><td>Google User Messaging Platform</td><td>地域の判定に必要な端末情報・IP アドレス、同意の選択</td><td>広告に関する同意の確認と管理 (欧州など、同意が必要な地域)</td></tr>
 </table>
 <p>写真、記録の内容、ゲーム名、呼び方は、これらのどこにも送りません。<br>
@@ -70,7 +71,7 @@
 
 <section id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="meta">App: AFK for Smiles (ゲームより笑顔)<br>Provider: Psychic Beaver<br>Effective date: December 16, 2026</p>
+<p class="meta">App: AFK for Smiles (ゲームより笑顔)<br>Provider: Psychic Beaver<br>Effective date: December 16, 2026<br>Last updated: December 21, 2026</p>
 
 <p>This policy explains how the Android app "AFK for Smiles" (the "App") handles information.</p>
 
@@ -81,7 +82,7 @@
 <ul>
   <li><strong>Photos</strong> (taken with the camera, or screenshots you choose): stored on your device. They are passed to another app or your gallery only when you choose to share or save them.</li>
   <li><strong>Record contents</strong> (dates, durations, feelings, game names, nicknames, settings): stored on your device.</li>
-  <li><strong>Face detection</strong>: to place face stamps on share cards, the App uses Google ML Kit to find faces on your device. Neither the images nor the results are sent anywhere.</li>
+  <li><strong>Face detection</strong>: to place face stamps on share cards, the App uses Google ML Kit to find faces on your device. Neither the images nor the results are sent anywhere (only diagnostic data about how the feature ran is sent to Google; see section 3).</li>
   <li><strong>Usage access</strong> (optional): only if you grant it, the App checks on your device which game you were just playing, to pre-select it. This is not sent anywhere.</li>
 </ul>
 
@@ -90,6 +91,7 @@
   <tr><th>Recipient</th><th>Data</th><th>Purpose / when</th></tr>
   <tr><td>Google Firebase Analytics</td><td>Types and counts of actions in the App (e.g. starting or finishing a record, sharing, viewing the summary), app instance ID, device model and OS, language, approximate region, app version</td><td>Understanding usage to improve the App. Only while "Send usage data" is on in Settings. Advertising ID collection is disabled</td></tr>
   <tr><td>Google AdMob</td><td>Advertising ID, IP address (approximate location), ad impression and viewing data, device and app information, fraud prevention and diagnostics data</td><td>Serving and measuring rewarded ads. Only when you choose to watch an ad</td></tr>
+  <tr><td>Google ML Kit (face detection)</td><td>Device model and OS, app package name and version, a per-installation ID (not intended to identify you or your device), and diagnostics such as processing time, image format and size, and errors. <strong>Your photos and the face detection results are not included</strong></td><td>Diagnostics and usage analytics of ML Kit by Google. When face detection is used to make a share card</td></tr>
   <tr><td>Google User Messaging Platform</td><td>Device information and IP address needed to determine your region, your consent choices</td><td>Requesting and managing consent for ads (in regions such as the EEA and UK)</td></tr>
 </table>
 <p>Photos, record contents, game names and nicknames are never sent to any of these.<br>
@@ -116,4 +118,4 @@ For how these services handle data, see Google's policies: <a href="https://poli
 </section>
 
 </body>
-</html>  
+</html>
